@@ -1,0 +1,2 @@
+<a href="http://stafabande.site">Stafaband</a> merupakan site download lagu Mp3 dan video yang lengkap, Anda dapat mengunduh lagu mp3 dengan mudah.Wap Mp3 menyediakan lagu pop indonesia, lagu barat, lagu dangdut lagu k-pop dan masih banyak lagi. Dan Lagu maupun Video akan setiap hari update yang terbaru dan terpopuler.
+Dan jangan lupa untuk boorkmark wap ini agar anda selalu mengetahui lagu maupun video terbaru atau lagu dan video yang sedang ngetren seperti di <a href="http://69blue.wapka.mobi">Mp3Pakis</a>.
